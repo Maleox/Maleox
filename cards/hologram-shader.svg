@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+<defs>
+  <radialGradient id="g" cx="50%" cy="50%" r="55%"><stop offset="0" stop-color="#ff0033" stop-opacity=".35"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+  <filter id="n" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <clipPath id="c"><rect width="400" height="300" rx="14"/></clipPath>
+</defs>
+<style>
+  .spin { transform-origin:200.0px 85px; animation: s 8s linear infinite; }
+  @keyframes s { 0%,100% { transform: scale(1) } 50% { transform: scale(1.12) } }
+  .f { font-family:'Segoe UI',Arial,sans-serif; } .m { font-family:Consolas,'Courier New',monospace; }
+</style>
+<g clip-path="url(#c)">
+  <rect width="400" height="300" fill="#0a0a0a"/>
+  <rect width="400" height="170" fill="#120206"/>
+  <g stroke="#ff0033" stroke-width=".6" opacity=".18"><line x1="0" y1="0" x2="0" y2="170"/><line x1="25" y1="0" x2="25" y2="170"/><line x1="50" y1="0" x2="50" y2="170"/><line x1="75" y1="0" x2="75" y2="170"/><line x1="100" y1="0" x2="100" y2="170"/><line x1="125" y1="0" x2="125" y2="170"/><line x1="150" y1="0" x2="150" y2="170"/><line x1="175" y1="0" x2="175" y2="170"/><line x1="200" y1="0" x2="200" y2="170"/><line x1="225" y1="0" x2="225" y2="170"/><line x1="250" y1="0" x2="250" y2="170"/><line x1="275" y1="0" x2="275" y2="170"/><line x1="300" y1="0" x2="300" y2="170"/><line x1="325" y1="0" x2="325" y2="170"/><line x1="350" y1="0" x2="350" y2="170"/><line x1="375" y1="0" x2="375" y2="170"/><line x1="400" y1="0" x2="400" y2="170"/><line x1="0" y1="0" x2="400" y2="0"/><line x1="0" y1="25" x2="400" y2="25"/><line x1="0" y1="50" x2="400" y2="50"/><line x1="0" y1="75" x2="400" y2="75"/><line x1="0" y1="100" x2="400" y2="100"/><line x1="0" y1="125" x2="400" y2="125"/><line x1="0" y1="150" x2="400" y2="150"/></g>
+  <rect width="400" height="170" fill="url(#g)"/>
+  <g class="spin" fill="none" stroke="#ff2a4a" stroke-width="2.5" stroke-linejoin="round" filter="url(#n)"><circle cx="200.0" cy="85" r="42"/><ellipse cx="200.0" cy="85" rx="18.900000000000002" ry="42"/><line x1="158.0" y1="85" x2="242.0" y2="85"/><ellipse cx="200.0" cy="85" rx="42" ry="14.7"/></g>
+  <line x1="0" y1="170" x2="400" y2="170" stroke="#ff0033" stroke-width="2"/>
+  <rect x="258.8" y="12" width="129.2" height="24" rx="4" fill="#000" stroke="#ff0033"/>
+  <text x="323.4" y="28.5" text-anchor="middle" class="m" font-size="12" fill="#ff4d6a">Python + GLSL</text>
+  <text x="20" y="204" class="f" font-size="19" font-weight="700" fill="#fff">Hologram Shader Pack</text>
+  <text x="20" y="230" class="f" font-size="13" fill="#a8a8a8">Koleksi shader hologram, dissolve</text>
+  <text x="20" y="248" class="f" font-size="13" fill="#a8a8a8">&amp; forcefield untuk real-time 3D.</text>
+  <text x="20" y="280" class="m" font-size="12" fill="#ff0033">▸ Shader · Real-time</text>
+</g>
+<rect x="1" y="1" width="398" height="298" rx="14" fill="none" stroke="#ff0033" stroke-opacity=".55" stroke-width="1.5"/>
+</svg>
