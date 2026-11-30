@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.svg" alt="3D Creator and Developer" width="100%"/>
+  <img src="./banner.svg?v=2" alt="3D Creator and Developer" width="100%"/>
 </p>
 
 <p align="center">
