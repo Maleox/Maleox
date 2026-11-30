@@ -34,7 +34,8 @@ class Maleox:
 ## 🔗 `3D Software & Tech Stack`
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=blender,unreal,unity,ps,python,js,threejs,git,vscode&theme=dark"/>
+  <img src="https://skillicons.dev/icons?i=blender,unreal,unity,ps,python,lua,js,threejs,git,vscode&theme=dark"/>
+  <img src="./icons/fivem.svg" height="48" alt="FiveM"/>
 </p>
 
 <p align="center">
