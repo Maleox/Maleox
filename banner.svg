@@ -35,9 +35,9 @@
 <ellipse cx="985" cy="345" rx="120" ry="14" fill="#ff0033" opacity=".25" class="pulse"/>
 
 <!-- extruded title -->
-<g class="t big"><text x="82.0" y="197.0" fill="#360010">3D ARTIST</text><text x="80.8" y="195.8" fill="#3f0010">3D ARTIST</text><text x="79.6" y="194.6" fill="#480010">3D ARTIST</text><text x="78.4" y="193.4" fill="#510010">3D ARTIST</text><text x="77.2" y="192.2" fill="#5a0010">3D ARTIST</text><text x="76.0" y="191.0" fill="#630010">3D ARTIST</text><text x="74.8" y="189.8" fill="#6c0010">3D ARTIST</text><text x="73.6" y="188.6" fill="#750010">3D ARTIST</text><text x="72.4" y="187.4" fill="#7e0010">3D ARTIST</text><text x="71.2" y="186.2" fill="#870010">3D ARTIST</text>
-  <text x="70" y="185" fill="url(#face)" stroke="#ff4d6a" stroke-width="1">3D ARTIST</text>
-  <text x="70" y="185" fill="#00e5ff" class="glitch" opacity="0">3D ARTIST</text>
+<g class="t big"><text x="82.0" y="197.0" fill="#360010">3D CREATOR</text><text x="80.8" y="195.8" fill="#3f0010">3D CREATOR</text><text x="79.6" y="194.6" fill="#480010">3D CREATOR</text><text x="78.4" y="193.4" fill="#510010">3D CREATOR</text><text x="77.2" y="192.2" fill="#5a0010">3D CREATOR</text><text x="76.0" y="191.0" fill="#630010">3D CREATOR</text><text x="74.8" y="189.8" fill="#6c0010">3D CREATOR</text><text x="73.6" y="188.6" fill="#750010">3D CREATOR</text><text x="72.4" y="187.4" fill="#7e0010">3D CREATOR</text><text x="71.2" y="186.2" fill="#870010">3D CREATOR</text>
+  <text x="70" y="185" fill="url(#face)" stroke="#ff4d6a" stroke-width="1">3D CREATOR</text>
+  <text x="70" y="185" fill="#00e5ff" class="glitch" opacity="0">3D CREATOR</text>
 </g>
 <g class="t mid"><text x="80" y="264" fill="#34000c">&amp; DEVELOPER</text><text x="79" y="263" fill="#3e000c">&amp; DEVELOPER</text><text x="78" y="262" fill="#48000c">&amp; DEVELOPER</text><text x="77" y="261" fill="#52000c">&amp; DEVELOPER</text><text x="76" y="260" fill="#5c000c">&amp; DEVELOPER</text><text x="75" y="259" fill="#66000c">&amp; DEVELOPER</text>
   <text x="74" y="258" fill="#ff0033" filter="url(#neon)">&amp; DEVELOPER</text>

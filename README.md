@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.svg" alt="3D Artist and Developer" width="100%"/>
+  <img src="./banner.svg" alt="3D Creator and Developer" width="100%"/>
 </p>
 
 <p align="center">
@@ -17,7 +17,7 @@
 
 ```python
 class Maleox:
-    role    = ["3D Artist", "Developer"]
+    role    = ["3D Creator", "Developer"]
     code    = ["Python", "JavaScript", "GLSL"]
     create  = ["Hard-Surface", "Texturing", "Rendering", "Automation"]
     mission = "Merging code and polygons into the future."
