@@ -11,9 +11,9 @@
 ## 🔗 `About Me & Pipeline`
 
 - 🎨 **3D Art & LookDev:** hard-surface modeling, PBR texturing, lighting & game-ready topology
-- ⚙️ **Tech Art & Dev:** Python add-on untuk Blender, shader custom, & tool otomasi pipeline
-- 🚀 **Currently Building:** sci-fi environment kit & 3D model viewer interaktif
-- 💬 **Ask Me About:** workflow Blender, scripting Python, optimasi aset 3D
+- ⚙️ **Tech Art & Dev:** Blender Python add-ons, custom shaders & pipeline automation tools
+- 🚀 **Currently Building:** a sci-fi environment kit & an interactive 3D model viewer
+- 💬 **Ask Me About:** Blender workflows, Python scripting & 3D asset optimization
 
 ```python
 class Maleox:
@@ -26,9 +26,9 @@ class Maleox:
 ## 🔗 `Project Showcase`
 
 <p align="center">
-  <img src="./cards/cyber-drone.svg" width="32%"/>
-  <img src="./cards/hologram-shader.svg" width="32%"/>
-  <img src="./cards/auto-lod.svg" width="32%"/>
+  <img src="./cards/cyber-drone.svg?v=2" width="32%"/>
+  <img src="./cards/hologram-shader.svg?v=2" width="32%"/>
+  <img src="./cards/auto-lod.svg?v=2" width="32%"/>
 </p>
 
 ## 🔗 `3D Software & Tech Stack`
