@@ -8,7 +8,7 @@
 
 ---
 
-## 🐍 `About Me & Pipeline`
+## 🔗 `About Me & Pipeline`
 
 - 🎨 **3D Art & LookDev:** hard-surface modeling, PBR texturing, lighting & game-ready topology
 - ⚙️ **Tech Art & Dev:** Python add-on untuk Blender, shader custom, & tool otomasi pipeline
@@ -23,7 +23,7 @@ class Maleox:
     mission = "Merging code and polygons into the future."
 ```
 
-## 🐍 `Project Showcase`
+## 🔗 `Project Showcase`
 
 <p align="center">
   <img src="./cards/cyber-drone.svg" width="32%"/>
@@ -31,7 +31,7 @@ class Maleox:
   <img src="./cards/auto-lod.svg" width="32%"/>
 </p>
 
-## 🐍 `3D Software & Tech Stack`
+## 🔗 `3D Software & Tech Stack`
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=blender,unreal,unity,ps,python,js,threejs,git,vscode&theme=dark"/>
